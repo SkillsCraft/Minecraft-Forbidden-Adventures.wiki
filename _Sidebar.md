@@ -1,4 +1,4 @@
-### Minecraft: Forbidden Adventures Wiki
+### Wiki Navigation
 
 * [**Home**](https://github.com/SkillsCraft/Minecraft-Forbidden-Adventures/wiki)
 * [**Changelog**](https://github.com/SkillsCraft/Minecraft-Forbidden-Adventures/wiki/Changelog)
