@@ -1,5 +1,3 @@
-### Changelog
-
-## Dev 0.0.1
+### Dev 0.0.1
 
 Initial creation of modpack.
