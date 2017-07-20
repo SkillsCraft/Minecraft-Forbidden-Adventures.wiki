@@ -1,2 +1,3 @@
 ### Welcome to the Minecraft: Forbidden Adventures wiki!
 This wiki is intended to fill your brain with all the information you need for Minecraft: Forbidden Adventures.
+Not sure where to start? Have a look at the [Getting Started](https://github.com/SkillsCraft/Minecraft-Forbidden-Adventures/wiki/Getting-Started) guide!
