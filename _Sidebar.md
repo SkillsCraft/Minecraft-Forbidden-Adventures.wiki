@@ -1,4 +1,4 @@
-# Overview
+# Index
 * [**Home**](https://github.com/SkillsCraft/Minecraft-Forbidden-Adventures/wiki)
 * [**Changelog**](https://github.com/SkillsCraft/Minecraft-Forbidden-Adventures/wiki/Changelog)
 ### Guides
