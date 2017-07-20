@@ -7,6 +7,7 @@ That's a very good question! There are tons of new features in Minecraft: Forbid
 
 Before you even start messing around with all these new features, you should configure your settings for an optimal experience. Under the main menu, there will be 4 buttons.
 
+***
 
 ![Play](http://i.imgur.com/vk616Mn.png)
 
