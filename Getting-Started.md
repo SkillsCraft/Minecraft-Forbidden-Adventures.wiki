@@ -13,10 +13,22 @@ Before you even start messing around with all these new features, you should con
 
 **The Play button sends you into the world of Minecraft: Forbidden Adventures.**
 
+***
+
 ![Options](http://i.imgur.com/m2xS8yc.png)
 
 **The Options button allows you to configure your game to your liking.**
 
+***
+
 ![Account](http://i.imgur.com/oeqhdGU.png)
 
 **The Account button allows you to quickly change the account you are using, and also allows you to easily re-log in case "your session gets invalidated" and you are somehow magically logged out for no apparent reason at all.**
+
+***
+
+![Exit](http://i.imgur.com/WKT8faL.png)
+
+**The Exit button allows you to quit Minecraft: Forbidden Adventures and returns you to your desktop.**
+
+***
