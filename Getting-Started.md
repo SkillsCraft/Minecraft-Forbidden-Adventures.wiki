@@ -3,11 +3,15 @@ You just finished downloading Minecraft: Forbidden Adventures after anxiously wa
 
 # Where do I begin?
 
-That's a very good question! There are tons of new features in Minecraft: Forbidden Adventures, and it's only natural to be confused after being exposed to them for the first time.
+That's a very good question! There are tons of new features in Minecraft: Forbidden Adventures, and it's only natural to be confused after being exposed to them for the first time. First, a warning...
 
-**It is imperative that you make sure to keep your game up-to-date. You may be unable to play without the latest updates.**
+***
 
-Before you even start messing around with all these new features, you should configure your settings for an optimal experience. Under the main menu, there will be 4 buttons for your clicking pleasure.
+# It is imperative that you make sure to keep your game up-to-date. You may be unable to play without the latest updates. Every time you launch your game, you will be able to see your current version on the top and the latest version right below it. Once again, make sure to update your game as necessary.
+
+***
+
+Before you start playing around with all these newfangled features, you should modify your settings for an optimal experience. Under the main menu, there will be 4 buttons for your clicking pleasure.
 
 ***
 
