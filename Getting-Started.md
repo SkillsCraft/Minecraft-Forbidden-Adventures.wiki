@@ -6,6 +6,8 @@ You just finished downloading Minecraft: Forbidden Adventures after anxiously wa
 That's a very good question! There are tons of new features in Minecraft: Forbidden Adventures, and it's only natural to be confused after being exposed to them for the first time.
 
 Before you even start messing around with all these new features, you should configure your settings for an optimal experience. Under the main menu, there will be 4 buttons.
+
+
 ![Play](http://i.imgur.com/vk616Mn.png)
 
 `The Play button sends you into the world of Minecraft: Forbidden Adventures.`
