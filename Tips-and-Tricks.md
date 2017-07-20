@@ -1,0 +1,2 @@
+# Tips and Tricks
+Minecraft: Forbidden Adventures introduces tons of new items and mobs, as well as new gameplay mechanics. The vast amount of new content makes it difficult for even veteran Minecraft players to get an idea about where to start.
