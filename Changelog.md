@@ -1,5 +1,5 @@
-### **Minecraft Forbidden Adventures** Changelog
+### Changelog
 
-## **Dev**
+## Dev 0.0.1
 
 Initial creation of modpack.
