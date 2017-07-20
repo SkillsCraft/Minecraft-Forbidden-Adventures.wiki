@@ -5,5 +5,5 @@ Not sure where to start? Have a look at the [Getting Started](https://github.com
 **This index is also available to the right of every wiki page!**
 * [**Home**](https://github.com/SkillsCraft/Minecraft-Forbidden-Adventures/wiki)
 * [**Changelog**](https://github.com/SkillsCraft/Minecraft-Forbidden-Adventures/wiki/Changelog)
-### Guide
+### Guides
 * [**Getting Started**](https://github.com/SkillsCraft/Minecraft-Forbidden-Adventures/wiki/Getting-Started)
