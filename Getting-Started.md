@@ -1,5 +1,5 @@
 ### Welcome to Minecraft: Forbidden Adventures!
-You just finished downloading Minecraft: Forbidden Adventures after anxiously waiting FOREVER for the download to finish. After waiting FOREVER for the game to load, you smash that **PLAY** button and enter the world of Minecraft: Forbidden Adventures and watch as a glorious, new world unfolds before your very own eyes. Hundreds of new blocks and items fill your screen as you take a gander at the available blocks and items, leading you to realize something...
+You just finished downloading Minecraft: Forbidden Adventures after anxiously waiting FOREVER for the download to finish. After waiting FOREVER for the game to load, you smash that **PLAY** button and enter the world of Minecraft: Forbidden Adventures and watch as a glorious, new world unfolds before your very own eyes. Hundreds of new blocks and items fill your screen as you take a gander at the available blocks and items in your inventory, leading you to wonder...
 
 # Where do I begin?
 
