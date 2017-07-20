@@ -7,10 +7,10 @@ That's a very good question! There are tons of new features in Minecraft: Forbid
 
 Before you even start messing around with all these new features, you should configure your settings for an optimal experience. Under the main menu, there will be 4 buttons.
 ![Play](http://i.imgur.com/vk616Mn.png)
-### The Play button sends you into the world of Minecraft: Forbidden Adventures.
+`The Play button sends you into the world of Minecraft: Forbidden Adventures.`
 
 ![Options](http://i.imgur.com/m2xS8yc.png)
-### The Options button allows you to configure your game to your liking.
+`The Options button allows you to configure your game to your liking.`
 
 ![Account](http://i.imgur.com/oeqhdGU.png)
-### The Account button allows you to quickly change the account you are using, and also allows you to easily re-log in case "your session gets invalidated" and you are somehow magically logged out for no apparent reason at all.
+`The Account button allows you to quickly change the account you are using, and also allows you to easily re-log in case "your session gets invalidated" and you are somehow magically logged out for no apparent reason at all.`
