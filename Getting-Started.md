@@ -23,7 +23,7 @@ Before you even start messing around with all these new features, you should con
 
 ![Account](http://i.imgur.com/oeqhdGU.png)
 
-**The Account button allows you to quickly change the account you are using, and also allows you to easily re-log in case "your session gets invalidated" and you are somehow magically logged out for no apparent reason at all.**
+**The Account button allows you to quickly change the account you are using. It also allows you to easily re-log into Minecraft, just in case "your session gets invalidated" and you are somehow logged out for no apparent reason at all (We've all been there!)**
 
 ***
 
