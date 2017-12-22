@@ -6,3 +6,5 @@
 ![Game Resources](https://i.imgur.com/2io2bkX.png)
 On the **RIGHT** panel, hover over the top resource pack (This should be SoundFix.zip) and click the triangle to remove the resource pack. Remove all the resource packs on the right panel except for the Default resource pack (The default resource pack should be unremovable!).
 5. On the **LEFT** panel, hover over the resource pack named **"HP_MFA_Core_Resources.zip"** and click the triangle to enable the resource pack.
+6. The only resource packs on the right panel that should be left are **"HP_MFA_Core_Resources.zip"** and **Default**. IF there are any other resource packs, remove them.
+7. Click **Done** and wait until the game returns you to the main options menu. The game may appear to have crashed, but rest assured, it probably hasn't. The game will freeze while it changes the high quality assets out for the low quality assets.
