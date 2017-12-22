@@ -12,3 +12,4 @@
 * [**Redstone Arsenal**](https://teamcofh.com/docs/redstone-arsenal/)
 * [**Applied Energistics 2**](http://ae-mod.info/)
 * [**Tough as Nails**](https://github.com/Glitchfiend/ToughAsNails/wiki)
+* [**Animania (Scroll Down)**](https://minecraft.curseforge.com/projects/animania)
