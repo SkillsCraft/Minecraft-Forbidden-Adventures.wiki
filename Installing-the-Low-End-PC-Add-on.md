@@ -11,7 +11,7 @@ If you are still worried about this being a virus, you can take a look at the so
 ***
 2. Place "Low End Installer v**X**.**X**.bat", where **X** represents the version number, into your game's install directory. This directory is the same folder as where **SkillsCraft Launcher.jar** is.
 ***
-3. Launch the installer and follow the instructions.
+3. Run the installer and follow the instructions.
 ***
 4. Once the installer is complete, launch Minecraft: Forbidden Adventures through the SkillsCraft Network Launcher.
 ***
