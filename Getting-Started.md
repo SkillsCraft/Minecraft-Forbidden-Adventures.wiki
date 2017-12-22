@@ -7,7 +7,7 @@ That's a very good question! There are tons of new features in Minecraft: Forbid
 
 ***
 
-### It is imperative that you ensure that Minecraft: Forbidden Adventures is kept up-to-date. You may be unable to play without the latest updates. Click **Check for Updates** in the SkillsCraft Network Launcher to verify that you have the latest version.
+### It is imperative that you ensure that Minecraft: Forbidden Adventures is kept up-to-date. You may be unable to play without the latest updates. Click "Check for Updates" in the SkillsCraft Network Launcher to verify that you have the latest version.
 
 ***
 
