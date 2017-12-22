@@ -17,7 +17,7 @@ If you are still worried about this being a virus, you can take a look at the so
 ***
 5. After Minecraft: Forbidden Adventures has loaded, click the blue gear on the main menu to open the options.
 ***
-6. Click Game Resources.
+6. Click **Game Resources**.
 ***
 7. You will see a screen similar to this.
 
