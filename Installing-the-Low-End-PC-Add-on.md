@@ -19,4 +19,4 @@ The end result should be similar to this:
 
 ![Game Resources](https://i.imgur.com/kEodCqt.png)
 
-76. Click **Done** and wait until the game returns you to the main options menu. The game may appear to have crashed, but rest assured, it probably hasn't. The game will freeze while it changes the high quality assets out for the low quality assets.
+6. Click **Done** and wait until the game returns you to the main options menu. The game may appear to have crashed, but rest assured, it probably hasn't. The game will freeze while it changes the high quality assets out for the low quality assets.
