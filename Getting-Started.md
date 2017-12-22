@@ -11,7 +11,7 @@ That's a very good question! There are tons of new features in Minecraft: Forbid
 
 ***
 
-Before you start playing around with all these newfangled features, you should modify your settings for an optimal experience. Under the main menu, there will be 4 buttons for your clicking pleasure.
+Before you start playing around with all these newfangled features, you should modify your settings for an optimal experience. Under the main menu, there will be 6 buttons for your clicking pleasure.
 
 ***
 
