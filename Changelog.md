@@ -1,3 +1,8 @@
+### Release Candidate Version 1.0.1 (MFA-RC1.0.1)
+---
+
+- Fixed a configuration issue.
+
 ### Release Candidate Version 1.0 (MFA-RC1.0)
 ---
 
