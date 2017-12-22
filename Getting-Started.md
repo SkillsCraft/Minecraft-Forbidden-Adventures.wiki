@@ -27,6 +27,12 @@ Before you start playing around with all these newfangled features, you should m
 
 ***
 
+![Report a Bug](https://i.imgur.com/DUB0ogb.png)
+
+**The Report a Bug button opens the issue tracker for Minecraft: Forbidden Adventures in your browser. Report any bugs you find here.**
+
+***
+
 ![Options](https://i.imgur.com/m2xS8yc.png)
 
 **The Options button allows you to configure your game to your liking.**
