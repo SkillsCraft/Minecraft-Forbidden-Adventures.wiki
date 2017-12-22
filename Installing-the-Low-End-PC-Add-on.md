@@ -1,4 +1,5 @@
 # Make sure to follow each step carefully! Do NOT skip any steps!
+***
 1. Launch Minecraft: Forbidden Adventures.
 ***
 2. Click the blue gear on the main menu to open the options.
