@@ -18,5 +18,5 @@ The only resource packs on the right panel that should be left are **HP_MFA_Core
 The end result should be similar to this:
 
 ![Game Resources](https://i.imgur.com/kEodCqt.png)
----
+***
 6. Click **Done** and wait until the game returns you to the main options menu. The game may appear to have crashed, but rest assured, it probably hasn't. The game will freeze while it changes the high quality assets out for the low quality assets.
