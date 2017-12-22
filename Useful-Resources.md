@@ -10,3 +10,4 @@
 * [**Thermal Foundation**](https://teamcofh.com/docs/thermal-foundation/)
 * [**Thermal Expansion**](https://teamcofh.com/docs/thermal-expansion/)
 * [**Thermal Dynamics**](https://teamcofh.com/docs/thermal-dynamics/)
+* [**Redstone Arsenal**](https://teamcofh.com/docs/redstone-arsenal/)
