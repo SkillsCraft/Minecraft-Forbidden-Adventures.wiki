@@ -3,3 +3,5 @@
 # General Reference
 * [**Google**](https://www.google.com/) anything you're unsure of in Minecraft: Forbidden Adventures.
 * [**Searching the Feed The Best Wiki**](https://ftb.gamepedia.com/index.php?search=) can provide you with information for many mods in Minecraft: Forbidden Adventures.
+# Individual Mods
+* [**Tough as Nails**](https://github.com/Glitchfiend/ToughAsNails/wiki)
