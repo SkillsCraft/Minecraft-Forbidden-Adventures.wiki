@@ -4,7 +4,7 @@
 * [**Google**](https://www.google.com/) anything you're unsure of in Minecraft: Forbidden Adventures.
 * [**Searching the Feed The Best Wiki**](https://ftb.gamepedia.com/index.php?search=) can provide you with information for many mods in Minecraft: Forbidden Adventures.
 # Individual Mods
-### Most individual mods have FTB Wiki pages containing a wealth of information. If there is a resource not listed under Individual Mods, try to search Google for the mod or [**search the FTB Wiki**](https://ftb.gamepedia.com/index.php?search=).
+### Most individual mods have FTB Wiki pages containing a wealth of information. If there is a resource not listed under Individual Mods, try to [search Google](https://www.google.com/) for the mod or [**search the FTB Wiki**](https://ftb.gamepedia.com/index.php?search=).
 * [**IndustrialCraft 2 Wiki**](https://wiki.industrial-craft.net/index.php?search=)
 * [**Tough as Nails**](https://github.com/Glitchfiend/ToughAsNails/wiki)
 * [**Thermal Foundation**](https://teamcofh.com/docs/thermal-foundation/)
