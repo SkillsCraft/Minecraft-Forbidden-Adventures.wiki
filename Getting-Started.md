@@ -21,7 +21,7 @@ Before you start playing around with all these newfangled features, you should m
 
 ***
 
-![Wiki](https://i.imgur.com/QoyUNIg.png)
+![Wiki](https://i.imgur.com/HyYHgjG.png)
 
 **The Wiki button opens the Minecraft: Forbidden Adventures Wiki in your browser.**
 
