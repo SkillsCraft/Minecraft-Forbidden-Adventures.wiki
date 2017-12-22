@@ -15,26 +15,33 @@ Before you start playing around with all these newfangled features, you should m
 
 ***
 
-![Play](http://i.imgur.com/vk616Mn.png)
+![Play](https://i.imgur.com/vk616Mn.png)
 
 **The Play button sends you into the world of Minecraft: Forbidden Adventures.**
 
 ***
 
-![Options](http://i.imgur.com/m2xS8yc.png)
+![Options](https://i.imgur.com/m2xS8yc.png)
 
 **The Options button allows you to configure your game to your liking.**
 
 ***
 
-![Account](http://i.imgur.com/oeqhdGU.png)
+![Account](https://i.imgur.com/oeqhdGU.png)
 
 **The Account button allows you to quickly change the account you are using. It also allows you to easily re-log into Minecraft, just in case "your session gets invalidated" and you are somehow logged out for no apparent reason at all (Let's face it, we've all been there)!**
 
 ***
 
-![Exit](http://i.imgur.com/WKT8faL.png)
+![Exit](https://i.imgur.com/WKT8faL.png)
 
 **The Exit button allows you to quit Minecraft: Forbidden Adventures and returns you to your desktop.**
 
 ***
+
+![Wiki](https://i.imgur.com/QoyUNIg.png)
+
+**The Wiki button opens the Minecraft: Forbidden Adventures Wiki in your browser.**
+
+***
+
