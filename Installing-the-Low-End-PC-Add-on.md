@@ -5,7 +5,7 @@ As long as you only install **HP_MFA_Core_Resources.zip** and no other resource 
 1. Download the Low End PC Installer for the version of your game.
 * [Release Version 1.0](https://www.dropbox.com/s/rq6mrs88apjvcw5/Low%20End%20PC%20Installer%20v1.0.bat?dl=1)
 
-If you have Windows Defender SmartScreen enabled, you may get a **Windows Protected your PC** alert. This is a false positive, as there is no publisher attached to the installer. Click **More info** below the message and **Run anyway** to run the installer. This is not a virus, but a case where the application publisher couldn't be found.
+If you have Windows Defender SmartScreen enabled, you may get a **Windows Protected your PC** alert. This is a false positive, as there is no publisher attached to the installer. Click **More info** below the message and **Run anyway** to run the installer. This is not a virus, but a case where the application publisher couldn't be found. Publishing applications costs money, money which SkillsCraft Network doesn't have.
 ***
 2. Place "Low End Installer v**X**.**X**.bat", where **X** represents the version number, into your game's install directory. This directory is the same folder as where **SkillsCraft Launcher.jar** is.
 ***
