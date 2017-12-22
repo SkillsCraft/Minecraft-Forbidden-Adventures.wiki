@@ -5,7 +5,7 @@ As long as you only install **HP_MFA_Core_Resources.zip** and no other resource 
 1. Download the Low End PC Installer for the version of your game.
 * [Release Version 1.0](https://cdn.rawgit.com/SkillsCraft/Minecraft-Forbidden-Adventures/master/Low%20End%20PC%20Installers/Low%20End%20PC%20Installer%20v1.0.bat)
 
-If you have Windows Defender SmartScreen enabled, you may get a **Windows Protected your PC** alert. This is a false positive, as there is no publisher attached to the installer. Click **More info** below the message and **Run anyway** to run the installer. This is not a virus, but a case where the application publisher couldn't be found. Publishing applications costs money, money which SkillsCraft Network doesn't have.
+If you have Windows Defender SmartScreen enabled, you may get a **Windows Protected your PC** alert. This is a false positive, as there is no publisher attached to the installer. Click **More info** below the message and click **Run anyway** to run the installer. This is not a virus, but a case where the application publisher couldn't be found. Publishing applications costs money, money which SkillsCraft Network doesn't have.
 
 If you are still worried about this being a virus, you can take a look at the source code [here](https://github.com/SkillsCraft/Minecraft-Forbidden-Adventures/tree/master/Low%20End%20PC%20Installers).
 ***
