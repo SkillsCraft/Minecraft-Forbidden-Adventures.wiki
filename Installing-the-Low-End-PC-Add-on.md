@@ -1,10 +1,10 @@
 # Make sure to follow each step carefully! Do NOT skip any steps!
 1. Launch Minecraft: Forbidden Adventures.
----
+***
 2. Click the blue gear on the main menu to open the options.
----
+***
 3. Click Game Resources.
----
+***
 4. You will see a screen similar to this.
 
 ![Game Resources](https://i.imgur.com/2io2bkX.png)
