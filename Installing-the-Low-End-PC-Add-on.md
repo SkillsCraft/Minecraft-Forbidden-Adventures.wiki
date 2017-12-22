@@ -2,6 +2,8 @@
 ---
 As long as you only install **HP_MFA_Core_Resources.zip** and no other resource packs, rest assured, you will **NOT** receive a ban, regardless of what the menus say.
 ***
+1. Download the Low End PC Installer for the version of your game.
+[Release Version 1.0](https://www.dropbox.com/s/rq6mrs88apjvcw5/Low%20End%20PC%20Installer%20v1.0.bat?dl=1)
 1. Launch Minecraft: Forbidden Adventures.
 ***
 2. Click the blue gear on the main menu to open the options.
