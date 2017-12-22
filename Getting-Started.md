@@ -21,6 +21,12 @@ Before you start playing around with all these newfangled features, you should m
 
 ***
 
+![Wiki](https://i.imgur.com/QoyUNIg.png)
+
+**The Wiki button opens the Minecraft: Forbidden Adventures Wiki in your browser.**
+
+***
+
 ![Options](https://i.imgur.com/m2xS8yc.png)
 
 **The Options button allows you to configure your game to your liking.**
@@ -36,12 +42,6 @@ Before you start playing around with all these newfangled features, you should m
 ![Exit](https://i.imgur.com/WKT8faL.png)
 
 **The Exit button allows you to quit Minecraft: Forbidden Adventures and returns you to your desktop.**
-
-***
-
-![Wiki](https://i.imgur.com/QoyUNIg.png)
-
-**The Wiki button opens the Minecraft: Forbidden Adventures Wiki in your browser.**
 
 ***
 
