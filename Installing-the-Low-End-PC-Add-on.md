@@ -1,4 +1,4 @@
-# Make sure to follow each step carefully! Do NOT skip any steps!
+### Please make sure to follow each step carefully! Do NOT skip any steps!
 ***
 1. Launch Minecraft: Forbidden Adventures.
 ***
