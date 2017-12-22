@@ -13,7 +13,7 @@ On the **RIGHT** panel, hover over the top resource pack (This should be SoundFi
 
 5. On the **LEFT** panel, hover over the resource pack named **"HP_MFA_Core_Resources.zip"** and click the triangle to enable the resource pack.
 
-6. The only resource packs on the right panel that should be left are **"HP_MFA_Core_Resources.zip"** and **Default**. IF there are any other resource packs, remove them.
+6. The only resource packs on the right panel that should be left are **"HP_MFA_Core_Resources.zip"** and **Default**. If there are any other resource packs on the right panel, remove them.
 
 The end result should be similar to this:
 
