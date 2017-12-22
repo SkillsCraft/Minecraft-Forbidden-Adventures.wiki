@@ -6,3 +6,6 @@
 # Individual Mods
 * [**IndustrialCraft 2 Wiki**](https://wiki.industrial-craft.net/index.php?search=)
 * [**Tough as Nails**](https://github.com/Glitchfiend/ToughAsNails/wiki)
+* [**Thermal Foundation**](https://teamcofh.com/docs/thermal-foundation/)
+* [**Thermal Expansion**](https://teamcofh.com/docs/thermal-expansion/)
+* [**Thermal Dynamics**](https://teamcofh.com/docs/thermal-dynamics/)
