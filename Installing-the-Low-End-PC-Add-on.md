@@ -1,3 +1,11 @@
+
+# THIS PAGE IS DEPRECATED. THE LOW END PC ADD-ON IS NO LONGER NECESSARY.
+
+
+
+
+
+
 ### Please make sure to follow each step carefully! Do NOT skip any steps!
 ---
 As long as you only install **HP_MFA_Core_Resources.zip** and no other resource packs, rest assured, you will **NOT** receive a ban, regardless of what the menus say.
