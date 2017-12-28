@@ -1,4 +1,7 @@
 # Latest Game Version: Release 1.1
+
+***
+
 # SkillsCraft Network Pages
 * [**SkillsCraft Network Store**](https://goo.gl/forms/HpQpbBgE5XydoD6t2)
 * [**Buy SkillsCraft Credits**](https://goo.gl/forms/ThvCy3UTOT77aJIo2)
