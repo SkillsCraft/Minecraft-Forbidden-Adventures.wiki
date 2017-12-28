@@ -1,3 +1,8 @@
+### Release Candidate Version 1.1 (MFA-RC1.1)
+---
+
+- Optimized performance.
+
 ### Release Candidate Version 1.0.1 (MFA-RC1.0.1)
 ---
 
