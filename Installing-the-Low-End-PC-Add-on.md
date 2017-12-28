@@ -1,9 +1,15 @@
----
-
+***
+***
+***
+***
+***
+***
 # THIS PAGE IS DEPRECATED. THE LOW END PC ADD-ON IS NO LONGER NECESSARY.
----
----
----
+***
+***
+***
+***
+***
 
 ### Please make sure to follow each step carefully! Do NOT skip any steps!
 ---
