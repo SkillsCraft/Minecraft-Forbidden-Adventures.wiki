@@ -12,3 +12,4 @@
 * [**Thermal Dynamics**](https://teamcofh.com/docs/thermal-dynamics/)
 * [**Redstone Arsenal**](https://teamcofh.com/docs/redstone-arsenal/)
 * [**Applied Energistics 2**](http://ae-mod.info/)
+* [**Minecraft Comes Alive**](http://www.radix-shock.com/mca--how-to-play.html)
