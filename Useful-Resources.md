@@ -11,5 +11,6 @@
 * [**Thermal Expansion**](https://teamcofh.com/docs/thermal-expansion/)
 * [**Thermal Dynamics**](https://teamcofh.com/docs/thermal-dynamics/)
 * [**Redstone Arsenal**](https://teamcofh.com/docs/redstone-arsenal/)
+* [**Forestry**](http://forestryforminecraft.info/)
 * [**Applied Energistics 2**](http://ae-mod.info/)
 * [**Minecraft Comes Alive**](http://www.radix-shock.com/mca--how-to-play.html)
