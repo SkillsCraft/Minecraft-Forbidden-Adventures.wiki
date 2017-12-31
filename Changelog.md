@@ -1,3 +1,8 @@
+### Release Candidate Version 1.1.1 (MFA-RC1.1.1)
+---
+
+- Upgraded game resources.
+
 ### Release Candidate Version 1.1 (MFA-RC1.1)
 ---
 
