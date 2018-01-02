@@ -1,8 +1,8 @@
 ### Release Candidate Version 1.1.2 (MFA-RC1.1.2)
 ---
 
-- Added SkillsCraft mod
-- Added BetterQuesting RF Expansion mod
+- Added SkillsCraft mod.
+- Added BetterQuesting RF Expansion mod.
 
 ### Release Candidate Version 1.1.1 (MFA-RC1.1.1)
 ---
