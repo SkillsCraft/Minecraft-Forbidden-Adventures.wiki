@@ -1,3 +1,8 @@
+### Release Candidate Version 1.1.3 (MFA-RC1.1.3)
+---
+
+- Updated SkillsCraft mod.
+
 ### Release Candidate Version 1.1.2 (MFA-RC1.1.2)
 ---
 
