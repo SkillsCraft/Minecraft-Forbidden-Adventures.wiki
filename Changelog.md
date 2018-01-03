@@ -1,3 +1,9 @@
+### Release Candidate Version 1.1.6 (MFA-RC1.1.6)
+---
+
+- Fixed Et Futurum crafting recipes.
+
+
 ### Release Candidate Version 1.1.5 (MFA-RC1.1.5)
 ---
 
