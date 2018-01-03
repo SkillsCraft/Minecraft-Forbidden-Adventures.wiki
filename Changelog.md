@@ -1,3 +1,8 @@
+### Release Candidate Version 1.1.4 (MFA-RC1.1.4)
+---
+
+- Added Et Futurum.
+
 ### Release Candidate Version 1.1.3 (MFA-RC1.1.3)
 ---
 
