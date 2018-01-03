@@ -1,3 +1,8 @@
+### Release Candidate Version 1.1.5 (MFA-RC1.1.5)
+---
+
+- Fixed Et Futurum world ticking.
+
 ### Release Candidate Version 1.1.4 (MFA-RC1.1.4)
 ---
 
