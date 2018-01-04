@@ -1,3 +1,8 @@
+### Release Candidate Version 1.1.9 (MFA-RC1.1.9)
+---
+
+- Added BetterAchievements.
+
 ### Release Candidate Version 1.1.8 (MFA-RC1.1.8)
 ---
 
