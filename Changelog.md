@@ -1,8 +1,12 @@
+### Release Candidate Version 1.1.8 (MFA-RC1.1.8)
+---
+
+- Revamped title screen.
+
 ### Release Candidate Version 1.1.7 (MFA-RC1.1.7)
 ---
 
 - Workaround for Et Futurum skin rendering bug.
-- Revamped title screen.
 
 ### Release Candidate Version 1.1.6 (MFA-RC1.1.6)
 ---
