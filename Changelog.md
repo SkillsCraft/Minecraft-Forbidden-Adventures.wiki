@@ -1,3 +1,9 @@
+### Release Candidate Version 1.1.10 (MFA-RC1.1.10)
+---
+
+- Fixed Nether Portal bug.
+- Fixed wrong Brewing Stand and Enchantment Table dropping when broken.
+
 ### Release Candidate Version 1.1.9 (MFA-RC1.1.9)
 ---
 
