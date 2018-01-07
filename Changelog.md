@@ -1,6 +1,11 @@
 ### Release Candidate Version 1.1.10 (MFA-RC1.1.10)
 ---
 
+- Fixed SkillsCraft Credit block hardness and resistance.
+
+### Release Candidate Version 1.1.10 (MFA-RC1.1.10)
+---
+
 - Fixed Nether Portal bug.
 - Fixed wrong Brewing Stand and Enchantment Table dropping when broken.
 
