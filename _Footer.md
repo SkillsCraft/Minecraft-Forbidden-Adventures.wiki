@@ -1,4 +1,4 @@
-### Latest Game Version: Release 1.2
+### Latest Game Version: Release 1.2.1
 
 ***
 
