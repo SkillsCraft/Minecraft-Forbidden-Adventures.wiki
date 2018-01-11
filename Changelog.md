@@ -1,4 +1,4 @@
-### Patch 1.2.1 (MFA-RC1.2.1)
+### Patch 1.2.2 (MFA-RC1.2.2)
 ---
 
 - Added Universal Singularities.
