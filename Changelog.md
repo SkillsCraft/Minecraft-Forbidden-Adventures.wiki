@@ -1,15 +1,19 @@
 ### Patch 1.2.1 (MFA-RC1.2.1)
 ---
 
-- Added more Creative only items craftable through the Dire Crafting Table
-- Updated SkillsCraft mod
+- Added Universal Singularities.
 
+### Patch 1.2.1 (MFA-RC1.2.1)
+---
+
+- Added more Creative only items craftable through the Dire Crafting Table.
+- Updated the SkillsCraft mod.
 
 ### Update 1.2 (MFA-RC1.2)
 ---
 
-- Added Hardcore Ender Expansion
-- Added a variety of Creative only items craftable through the Dire Crafting Table
+- Added Hardcore Ender Expansion.
+- Added a variety of Creative only items craftable through the Dire Crafting Table.
 
 ### Patch 1.1.11 (MFA-RC1.1.11)
 ---
