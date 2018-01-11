@@ -11,7 +11,7 @@
 - Added Hardcore Ender Expansion
 - Added a variety of Creative only items craftable through the Dire Crafting Table
 
-### Release Candidate Version 1.1.10 (MFA-RC1.1.11)
+### Release Candidate Version 1.1.11 (MFA-RC1.1.11)
 ---
 
 - Fixed SkillsCraft Credit block hardness and resistance.
