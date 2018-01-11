@@ -1,3 +1,10 @@
+### Release Candidate Version 1.2.1 (MFA-RC1.2.1)
+---
+
+- Added more Creative only items craftable through the Dire Crafting Table
+- Updated SkillsCraft mod
+
+
 ### Release Candidate Version 1.2 (MFA-RC1.2)
 ---
 
