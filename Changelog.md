@@ -1,3 +1,9 @@
+### Patch 1.2.3 (MFA-RC1.2.3)
+---
+
+- Fixed issue with not being able to see Twilight Forest maps.
+- Made Hardcore Ender Expansion and Applied Energistics 2 compasses viewable in hand.
+
 ### Patch 1.2.2 (MFA-RC1.2.2)
 ---
 
