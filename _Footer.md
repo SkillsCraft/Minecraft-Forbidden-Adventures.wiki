@@ -1,4 +1,4 @@
-### Minecraft: Forbidden Adventures - Patch 1.2.3
+### Minecraft: Forbidden Adventures - Patch 1.2.4
 
 ***
 
