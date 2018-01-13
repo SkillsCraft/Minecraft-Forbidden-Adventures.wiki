@@ -1,8 +1,17 @@
+### Patch 1.2.4 (MFA-RC1.2.4)
+---
+
+- Added ambient music in The End.
+- Added music for boss battles.
+- Updated Sildur's Vibrant Shaders to v1.166.
+- Updated Sildur's Enhanced Default shaders to v1.01.
+- Added Ebin Shaders by Continuum Graphics, a faster alternative to Continuum shaders.
+
 ### Patch 1.2.3 (MFA-RC1.2.3)
 ---
 
 - Fixed issue with not being able to see Twilight Forest maps.
-- Made Hardcore Ender Expansion ~~and Applied Energistics 2~~ compasses viewable in hand.
+- Made Hardcore Ender Expansion Biome Compass viewable in hand.
 
 ### Patch 1.2.2 (MFA-RC1.2.2)
 ---
