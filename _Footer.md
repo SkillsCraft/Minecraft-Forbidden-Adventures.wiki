@@ -1,4 +1,4 @@
-### Latest Game Version: Patch 1.2.2
+### Minecraft: Forbidden Adventures - Patch 1.2.3
 
 ***
 
