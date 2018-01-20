@@ -1,3 +1,9 @@
+### Patch 1.2.5 (MFA-RC1.2.5)
+---
+
+- Fixed a MCA Villager Skin.
+- Fixed not being able to see the Thaumometer interface when held.
+
 ### Patch 1.2.4 (MFA-RC1.2.4)
 ---
 
