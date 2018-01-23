@@ -1,3 +1,8 @@
+### Patch 1.2.6 (MFA-RC1.2.6)
+---
+
+- Added ArchitectureCraft.
+
 ### Patch 1.2.5 (MFA-RC1.2.5)
 ---
 
