@@ -1,3 +1,8 @@
+### Patch 1.2.7 (MFA-RC1.2.7)
+---
+
+- Added Cooking for Blockheads.
+
 ### Patch 1.2.6 (MFA-RC1.2.6)
 ---
 
